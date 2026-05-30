@@ -1,0 +1,26 @@
+@use '@angular/material' as mat;
+
+html {
+  color-scheme: light;
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(1200px circle at 20% 0%, rgba(25, 118, 210, 0.10), transparent 60%),
+              radial-gradient(1200px circle at 80% 0%, rgba(13, 71, 161, 0.10), transparent 55%),
+              linear-gradient(180deg, #fafafa 0%, #ffffff 40%, #f7f7fb 100%);
+}
+
+a {
+  color: inherit;
+}
